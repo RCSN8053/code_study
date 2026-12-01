@@ -1,0 +1,12 @@
+# 빌드·디버그 산출물 예시 (C/C++ 기준, 필요한 것만 남기세요)
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dSYM/
+build/
+out/
+bin/
+.vscode/

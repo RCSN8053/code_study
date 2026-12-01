@@ -7,8 +7,9 @@ vector<int> mk_vector_int();
 double average_vector(vector<int> v);
 
 int main() {
-
+    
     cout << "평균 : " << average_vector(mk_vector_int()) << endl;
+
     // vector<int> battery;
     // int value = 0;
     // while(value != -1){

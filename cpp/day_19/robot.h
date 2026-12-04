@@ -19,4 +19,6 @@ public:
     std::string getName() const;
     int getBattery() const;
     int getDeliveries() const;
+    bool chargeIfNeeded();
+    void handleCharging(Robot& robot, int battery_before_charge);
 };

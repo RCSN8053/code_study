@@ -39,3 +39,15 @@ int Robot::getBattery() const {
 int Robot::getDeliveries() const {
     return deliveries;
 }
+
+bool Robot::hasMoreBatteryThan(const Robot& other) const {
+    return battery > other.battery;
+}
+bool Robot::chargeIfNeeded() {
+    if (battery < 20) {
+        battery = 60;
+        return true;
+    }
+    return false;
+}
+

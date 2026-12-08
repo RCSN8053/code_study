@@ -65,6 +65,7 @@ void loop() {
       if(state == 'WAIT'){
         waitCount++;
         Serial.println("PIR 0 / ANGLE 30 / WAIT");
+        setColor(128,128,0);
         if(waitCount == 150){
           state = 'CLOSED';
           waitCount = 0;

@@ -11,3 +11,9 @@ out/
 bin/
 .vscode/
 *.zip
+.venv/
+.venv-hand/
+**/__pycache__/
+*.pyc
+outputs/
+landscape_out.png
